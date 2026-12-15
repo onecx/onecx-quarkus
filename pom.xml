@@ -52,7 +52,7 @@
         <quarkus.hibernate-orm.version>7.2.6.Final</quarkus.hibernate-orm.version>
         <quarkiverse.quarkus-openapi-generator.version>2.25.0</quarkiverse.quarkus-openapi-generator.version>
         <quarkiverse.mockserver.version>1.18.0</quarkiverse.mockserver.version>
-        <quarkiverse.quarkus-operator-sdk.version>7.8.0</quarkiverse.quarkus-operator-sdk.version>
+        <quarkiverse.quarkus-operator-sdk.version>8.0.0</quarkiverse.quarkus-operator-sdk.version>
 
         <!-- tkit -->
         <tkit.quarkus.version>6.2.0</tkit.quarkus.version>
